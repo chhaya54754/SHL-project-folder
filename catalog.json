@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Java 8 (New)",
+    "description": "Measures Java programming ability",
+    "url": "https://www.shl.com",
+    "test_type": "Technical"
+  },
+  {
+    "name": "OPQ Personality Test",
+    "description": "Measures workplace personality and behavioral preferences",
+    "url": "https://www.shl.com",
+    "test_type": "Personality"
+  },
+  {
+    "name": "GSA Test",
+    "description": "Measures cognitive and problem-solving ability",
+    "url": "https://www.shl.com",
+    "test_type": "Cognitive"
+  }
+]
